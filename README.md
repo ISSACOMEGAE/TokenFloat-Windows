@@ -1,6 +1,6 @@
 # TokenFloat 1.0.1 Windows版
 
-本版依据 [sixiaohanle/token-float](https://github.com/sixiaohanle/token-float/tree/72c01fd180879c73eb722dd55593b4c47ce92983) v0.8.1 移植，沿用原项目小猫图集、尺寸、配色、统计逻辑与 MIT 许可。Windows 版独立维护，未获原作者签名或背书。
+本版依据 [sixiaohanle/token-float](https://github.com/sixiaohanle/token-float/tree/72c01fd180879c73eb722dd55593b4c47ce92983) v0.8.1 ,改进小猫图集、尺寸、配色、统计逻辑与 MIT 许可。Windows 版独立维护。
 
 ## 1.0.1 修复
 
