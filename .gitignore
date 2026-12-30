@@ -1,0 +1,8 @@
+*.exe
+*.pdb
+preview/
+settings.json
+history.sqlite
+*.jsonl
+*.log
+.env
