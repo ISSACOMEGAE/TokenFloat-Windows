@@ -1,4 +1,7 @@
 # TokenFloat 1.0.1 Windows版
+<img width="632" height="946" alt="image" src="https://github.com/user-attachments/assets/1789cc91-3343-428b-8698-d010f7feb5ca" />
+<img width="1374" height="1048" alt="image" src="https://github.com/user-attachments/assets/8765de3a-e6da-49bb-b287-a2a00d7746ac" />
+<img width="1384" height="1058" alt="image" src="https://github.com/user-attachments/assets/ac74d917-4b7f-4ee1-b9b9-d88f09d2f00a" />
 
 本版依据 [sixiaohanle/token-float](https://github.com/sixiaohanle/token-float/tree/72c01fd180879c73eb722dd55593b4c47ce92983) v0.8.1 ,改进小猫图集、尺寸、配色、统计逻辑与 MIT 许可。Windows 版独立维护。
 
